@@ -1,0 +1,52 @@
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#045aa4,#02464a , rgb(0, 0, 61));
+text-align:center;
+color:white;
+padding-top:40px;
+}
+
+.container{
+background:rgba(0,0,0,0.5);
+padding:30px;
+width:500px;
+margin:auto;
+border-radius:15px;
+}
+
+.choice{
+width:120px;
+margin:15px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.choice:hover{
+transform:scale(1.2);
+
+box-shadow: 0 0 20px #ffffff;
+    
+}
+
+.ai-img{
+width:120px;
+margin-top:15px;
+}
+
+#result{
+font-size:22px;
+margin-top:10px;
+}
+
+#score{
+font-size:20px;
+margin-top:15px;
+}
+
+button{
+padding:12px 20px;
+font-size:18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
